@@ -1,0 +1,19 @@
+﻿<Application x:Class="FlightBooking.App"
+xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+xmlns:vm="clr-namespace:FlightBooking.ViewModels"
+xmlns:views="clr-namespace:FlightBooking.Views">
+
+    <Application.Resources>
+
+        <DataTemplate DataType="{x:Type vm:HomeFlightViewModel}">
+            <views:HomeFlightView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:AddFlightViewModel}">
+            <views:AddFlightView/>
+        </DataTemplate>
+
+    </Application.Resources>
+
+</Application>
